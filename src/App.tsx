@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { lazy, Suspense, useState } from 'react';
 import { ArrowRight, ShoppingBag } from 'lucide-react';
 import { DISHES, Dish, PageRoute } from './data/ghorerData';
 import { Navbar } from './components/Navbar';
@@ -7,11 +7,22 @@ import { CartDrawer, CartItem } from './components/CartDrawer';
 import { SearchModal } from './components/SearchModal';
 import { LocationModal } from './components/LocationModal';
 import { HomePage } from './pages/HomePage';
-import { ExploreFoodPage } from './pages/ExploreFoodPage';
-import { SubscriptionsPage } from './pages/SubscriptionsPage';
-import { BecomeChefPage } from './pages/BecomeChefPage';
-import { HomeChefsPage } from './pages/HomeChefsPage';
-import { FoodSafetyPage } from './pages/FoodSafetyPage';
+
+const ExploreFoodPage = lazy(() =>
+  import('./pages/ExploreFoodPage').then((m) => ({ default: m.ExploreFoodPage }))
+);
+const SubscriptionsPage = lazy(() =>
+  import('./pages/SubscriptionsPage').then((m) => ({ default: m.SubscriptionsPage }))
+);
+const BecomeChefPage = lazy(() =>
+  import('./pages/BecomeChefPage').then((m) => ({ default: m.BecomeChefPage }))
+);
+const HomeChefsPage = lazy(() =>
+  import('./pages/HomeChefsPage').then((m) => ({ default: m.HomeChefsPage }))
+);
+const FoodSafetyPage = lazy(() =>
+  import('./pages/FoodSafetyPage').then((m) => ({ default: m.FoodSafetyPage }))
+);
 
 export function App() {
   const [activeRoute, setActiveRoute] = useState<PageRoute>('home');
@@ -107,48 +118,56 @@ export function App() {
       />
 
       <main className="flex-1 w-full">
-        {activeRoute === 'home' && (
-          <HomePage
-            selectedNeighborhood={selectedNeighborhood}
-            onOpenLocation={() => setLocationOpen(true)}
-            onNavigate={handleNavigate}
-            onSearchExplore={handleSearchExplore}
-            onFilterByChef={handleFilterByChef}
-            onAddToCart={handleAddToCart}
-            favorites={favorites}
-            onToggleFavorite={handleToggleFavorite}
-          />
-        )}
+        <Suspense
+          fallback={
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center text-sm text-on-surface-variant">
+              Loading kitchen menu...
+            </div>
+          }
+        >
+          {activeRoute === 'home' && (
+            <HomePage
+              selectedNeighborhood={selectedNeighborhood}
+              onOpenLocation={() => setLocationOpen(true)}
+              onNavigate={handleNavigate}
+              onSearchExplore={handleSearchExplore}
+              onFilterByChef={handleFilterByChef}
+              onAddToCart={handleAddToCart}
+              favorites={favorites}
+              onToggleFavorite={handleToggleFavorite}
+            />
+          )}
 
-        {activeRoute === 'explore-food' && (
-          <ExploreFoodPage
-            key={`${exploreQuery}-${exploreChefFilter ?? 'all'}`}
-            initialSearchQuery={exploreQuery}
-            initialChefFilter={exploreChefFilter}
-            selectedNeighborhood={selectedNeighborhood}
-            onSelectNeighborhood={setSelectedNeighborhood}
-            onAddToCart={handleAddToCart}
-            favorites={favorites}
-            onToggleFavorite={handleToggleFavorite}
-          />
-        )}
+          {activeRoute === 'explore-food' && (
+            <ExploreFoodPage
+              key={`${exploreQuery}-${exploreChefFilter ?? 'all'}`}
+              initialSearchQuery={exploreQuery}
+              initialChefFilter={exploreChefFilter}
+              selectedNeighborhood={selectedNeighborhood}
+              onSelectNeighborhood={setSelectedNeighborhood}
+              onAddToCart={handleAddToCart}
+              favorites={favorites}
+              onToggleFavorite={handleToggleFavorite}
+            />
+          )}
 
-        {activeRoute === 'meal-subscriptions' && (
-          <SubscriptionsPage selectedNeighborhood={selectedNeighborhood} />
-        )}
+          {activeRoute === 'meal-subscriptions' && (
+            <SubscriptionsPage selectedNeighborhood={selectedNeighborhood} />
+          )}
 
-        {activeRoute === 'our-home-chefs' && (
-          <HomeChefsPage
-            onFilterByChef={handleFilterByChef}
-            onNavigate={handleNavigate}
-          />
-        )}
+          {activeRoute === 'our-home-chefs' && (
+            <HomeChefsPage
+              onFilterByChef={handleFilterByChef}
+              onNavigate={handleNavigate}
+            />
+          )}
 
-        {activeRoute === 'food-safety' && (
-          <FoodSafetyPage onNavigate={handleNavigate} />
-        )}
+          {activeRoute === 'food-safety' && (
+            <FoodSafetyPage onNavigate={handleNavigate} />
+          )}
 
-        {activeRoute === 'become-a-home-chef' && <BecomeChefPage />}
+          {activeRoute === 'become-a-home-chef' && <BecomeChefPage />}
+        </Suspense>
       </main>
 
       <Footer
