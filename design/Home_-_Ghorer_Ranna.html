@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "secondary-fixed": "#ffdcc3",
+          "primary-container": "#b83b26",
+          "on-primary-fixed-variant": "#8b1a09",
+          "on-error": "#ffffff",
+          "surface-tint": "#ac331f",
+          "surface-container-highest": "#ebe0db",
+          "on-background": "#1f1b18",
+          "on-primary-fixed": "#3f0300",
+          "on-tertiary-fixed": "#00210a",
+          "error-container": "#ffdad6",
+          "tertiary": "#005c27",
+          "on-surface": "#1f1b18",
+          "surface-container": "#f7ece7",
+          "on-tertiary-fixed-variant": "#005323",
+          "on-secondary-fixed": "#2f1500",
+          "primary": "#962311",
+          "primary-fixed-dim": "#ffb4a6",
+          "on-secondary-fixed-variant": "#6e3900",
+          "inverse-primary": "#ffb4a6",
+          "on-primary": "#ffffff",
+          "on-secondary": "#ffffff",
+          "on-primary-container": "#ffdfd9",
+          "secondary": "#904d00",
+          "surface-container-low": "#fcf1ec",
+          "on-tertiary": "#ffffff",
+          "surface-container-high": "#f1e6e1",
+          "background": "#fff8f5",
+          "surface-bright": "#fff8f5",
+          "on-secondary-container": "#663500",
+          "secondary-fixed-dim": "#ffb77d",
+          "inverse-on-surface": "#f9efe9",
+          "tertiary-fixed-dim": "#79db8d",
+          "on-surface-variant": "#59413d",
+          "surface-variant": "#ebe0db",
+          "on-tertiary-container": "#98fcaa",
+          "surface-dim": "#e2d8d3",
+          "tertiary-fixed": "#95f8a7",
+          "secondary-container": "#fe932c",
+          "primary-fixed": "#ffdad3",
+          "error": "#ba1a1a",
+          "outline-variant": "#e0bfb9",
+          "outline": "#8c716b",
+          "on-error-container": "#93000a",
+          "surface-container-lowest": "#ffffff",
+          "tertiary-container": "#007735",
+          "surface": "#fff8f5",
+          "inverse-surface": "#352f2c"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-lg": "1.5rem",
+          "margin-tablet": "1.5rem",
+          "space-md": "1rem",
+          "margin-desktop": "3rem",
+          "space-sm": "0.5rem",
+          "gutter-desktop": "1.5rem",
+          "margin": "1rem",
+          "space-xs": "0.25rem",
+          "gutter-tablet": "1.25rem",
+          "gutter": "1rem",
+          "space-xl": "2.5rem"
+        },
+        "fontFamily": {
+          "label-md": [
+            "Plus Jakarta Sans"
+          ],
+          "title-md": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "body-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "label-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "display-lg": [
+            "Playfair Display"
+          ],
+          "title-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "body-md": [
+            "Plus Jakarta Sans"
+          ],
+          "body-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "display-lg-mobile": [
+            "Playfair Display"
+          ],
+          "currency-display": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-lg-mobile": [
+            "Playfair Display"
+          ],
+          "headline-md": [
+            "Playfair Display"
+          ],
+          "headline-lg": [
+            "Playfair Display"
+          ]
+        },
+        "fontSize": {
+          "label-md": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.04em",
+              "fontWeight": "700"
+            }
+          ],
+          "title-md": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-sm": [
+            "20px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "700"
+            }
+          ],
+          "body-sm": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "fontWeight": "400"
+            }
+          ],
+          "label-sm": [
+            "11px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "600"
+            }
+          ],
+          "display-lg": [
+            "48px",
+            {
+              "lineHeight": "56px",
+              "fontWeight": "700"
+            }
+          ],
+          "title-sm": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "600"
+            }
+          ],
+          "body-md": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-lg": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "display-lg-mobile": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "fontWeight": "700"
+            }
+          ],
+          "currency-display": [
+            "22px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "700"
+            }
+          ],
+          "headline-lg-mobile": [
+            "26px",
+            {
+              "lineHeight": "34px",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-md": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg": [
+            "36px",
+            {
+              "lineHeight": "44px",
+              "fontWeight": "600"
+            }
+          ]
+        }
+      },
+    },
+  }</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 shadow-[0_1px_8px_rgba(98,48,20,0.06)]"><div class="bg-primary text-on-primary py-space-xs px-margin-desktop"><div class="max-w-7xl mx-auto flex items-center justify-between font-label-sm text-label-sm"><div class="flex items-center gap-space-sm mx-auto md:mx-0 text-center"><span class="material-symbols-outlined text-sm">local_shipping</span><span>Now delivering fresh homemade meals across Bashundhara R/A, Dhaka! • 15% off first student subscription with code <strong class="underline tracking-wider">MAA15</strong> • 100% Verified Home Kitchens</span></div><div class="hidden lg:flex items-center gap-space-md"><span class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-sm text-tertiary-fixed">verified_user</span>Safe Kitchen Certified</span><span class="text-on-primary/60">|</span><span class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-sm">call</span>Helpline: 09612-GHORER</span></div></div></div><div class="h-20 bg-surface/95 backdrop-blur-xl"><div class="max-w-7xl mx-auto px-margin-desktop h-full flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg flex-shrink-0"><div class="flex items-center gap-space-sm"><img alt="Ghorer Ranna Official Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBbRAORshZ2t81R17hnFyXt6-WN589EFzL3K7aETBObztitoEGARu2weLgDG-lq9H-Qtewu_nLNsVkVM0UQn_aJvbncw5-MwxzlwcC76UGrracRQUFHCI71niEW7qGnijIGSKMliIuL1xMtdwZrhO6PlIBc0_3n2l4vupL6x93fr57K0Zm0JBmeFIv2knT_LkvIbKUlsPczqTvX1X5UWL353JGXm6TgXNYLi-Uo2nr1"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold leading-none">GHORER RANNA</span><span class="font-label-sm text-label-sm text-secondary font-medium tracking-widest mt-0.5">ঘরের রান্না • BANGLADESH</span></div></div><div class="hidden xl:flex items-center bg-surface-container-low px-space-md py-space-xs rounded-full gap-space-xs cursor-pointer shadow-[0_1px_4px_rgba(98,48,20,0.04)]"><span class="material-symbols-outlined text-primary text-base">location_on</span><span class="font-label-md text-label-md text-on-surface font-semibold">Bashundhara R/A, Dhaka</span><span class="font-body-sm text-body-sm text-primary underline ml-space-xs">(Change)</span></div></div><nav class="hidden lg:flex items-center gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-bold rounded-lg"><a aria-current="page" class="px-space-sm py-space-xs transition-colors bg-primary-container text-on-primary font-bold rounded-lg" data-path="home" href="#">Home</a><a class="px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors font-title-sm text-title-sm" data-path="explore-food" href="#">Explore Food</a><a class="px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors font-title-sm text-title-sm" data-path="meal-subscriptions" href="#">Meal Subscriptions</a><a class="px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors font-title-sm text-title-sm" data-path="our-home-chefs" href="#">Our Home Chefs</a><a class="px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors font-title-sm text-title-sm" data-path="food-safety-&amp;-hygiene" href="#">Food Safety &amp; Hygiene</a></nav><div class="flex items-center gap-space-sm flex-shrink-0"><button class="p-space-sm rounded-full bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors flex items-center justify-center" title="Search Morog Polao, Rui Macher Jhol, Kitchens" type="button"><span class="material-symbols-outlined text-xl">search</span></button><a class="flex items-center gap-space-xs bg-surface-container-low px-space-md py-space-xs rounded-full hover:bg-surface-container transition-colors" data-path="cart" href="#"><span class="material-symbols-outlined text-primary text-xl">shopping_bag</span><span class="font-currency-display text-title-sm text-on-surface font-bold">৳ 0</span><span class="font-label-sm text-label-sm text-on-surface-variant">(0 items)</span></a><a class="hidden sm:inline-flex items-center px-space-md py-space-xs rounded-full bg-secondary-fixed text-on-secondary-fixed font-title-sm text-title-sm font-semibold hover:bg-secondary-fixed-dim transition-colors" data-path="become-a-home-chef" href="#"><span class="material-symbols-outlined text-base mr-1">skillet</span>Join as Chef</a><div class="flex items-center gap-space-xs bg-surface-container-low py-space-xs pl-space-xs pr-space-md rounded-full shadow-[0_1px_4px_rgba(98,48,20,0.04)]"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDv7bFY63kk0zCtCy2zbh0L4MSfGRD8rlApYzIwzSrARQkvsmm5FfDZD7X21wcPIOwUrylHDYyeRTyRgCwN4zc05ISUpM5p7apDlswkuq2bnmzZ5CFYLNL5a9rSWmybzWDw8EhZtHSv0pE877GPYwvUDDviyR4oxioQAOGgiKjxARs_f6t5lhHaiBjnKf2zPfV637Isvy2-7mClRcYMoteGbp-m13CCso7SaYl0j3o"/><div class="hidden md:flex flex-col text-left"><span class="font-label-sm text-label-sm text-on-surface font-bold leading-tight">Tanvir</span><span class="font-body-sm text-body-sm text-on-surface-variant leading-tight">Mess #4</span></div></div></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-200px)]"><div class="flex flex-col w-full">
+<!-- ======================== HERO SECTION ======================== -->
+<section class="relative w-full bg-surface-container-low overflow-hidden py-space-xl lg:py-24">
+<!-- Ambient terracotta aura glow -->
+<div class="absolute -top-32 -left-20 w-96 h-96 rounded-full bg-secondary-fixed opacity-30 blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/2 -right-32 w-80 h-80 rounded-full bg-primary-fixed opacity-40 blur-3xl pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-margin-desktop relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Left Hero Content -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Overline Badge -->
+<div class="inline-flex items-center gap-space-xs self-start px-space-md py-space-xs rounded-full bg-secondary-fixed text-on-secondary-fixed shadow-sm">
+<span class="material-symbols-outlined text-base">favorite</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-bold">100% Home Cooked • বিশুদ্ধ খাঁটি সরিষার তেল</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-primary leading-tight font-bold">
+            Missing Maa's Ranna? <br class="hidden sm:inline"/>
+<span class="text-on-surface italic font-normal">We've Got You Covered!</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+            Fresh, affordable, homemade Bengali meals prepared with love by trusted local home cooks in Bashundhara R/A &amp; across Dhaka. Wholesome daily tiffins without commercial restaurant oil or food-colors.
+          </p>
+<!-- Interactive Search & Neighborhood Selector -->
+<div class="mt-space-sm p-space-xs rounded-2xl bg-surface-container-lowest shadow-md flex flex-col sm:flex-row items-stretch gap-space-xs">
+<!-- Location Dropdown Pill -->
+<div class="flex items-center gap-space-xs px-space-md py-space-sm rounded-xl bg-surface-container-high text-on-surface flex-shrink-0 cursor-pointer">
+<span class="material-symbols-outlined text-primary text-xl">near_me</span>
+<div class="flex flex-col text-left">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Deliver to</span>
+<span class="font-title-sm text-title-sm font-bold flex items-center gap-1">Bashundhara R/A <span class="material-symbols-outlined text-xs">expand_more</span></span>
+</div>
+</div>
+<!-- Dish Search Bar -->
+<div class="flex items-center gap-space-xs flex-1 px-space-md py-space-sm">
+<span class="material-symbols-outlined text-on-surface-variant text-xl">search</span>
+<input class="w-full bg-transparent font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none" placeholder="Search 'Shorshe Ilish', 'Dim Bhuna', 'Alu Bhorta' or chef..." type="text"/>
+</div>
+<button class="px-space-lg py-space-md rounded-xl bg-primary text-on-primary font-title-sm text-title-sm font-semibold hover:bg-primary-container transition-all active:scale-95 shadow-sm flex items-center justify-center gap-space-xs" type="button">
+<span>Find Meals</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+<!-- Quick Navigation CTA Pills -->
+<div class="flex flex-wrap items-center gap-space-xs pt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold uppercase tracking-wider mr-1">Quick Links:</span>
+<a class="px-space-md py-space-xs rounded-full bg-surface-container text-on-surface font-title-sm text-title-sm hover:bg-primary hover:text-on-primary transition-all" href="#todays-specials">Order Your Meal</a>
+<a class="px-space-md py-space-xs rounded-full bg-secondary-fixed text-on-secondary-fixed font-title-sm text-title-sm font-bold hover:bg-secondary-fixed-dim transition-all" href="#student-combos">Student Mess Pass</a>
+<a class="px-space-md py-space-xs rounded-full bg-surface-container-high text-primary font-title-sm text-title-sm font-semibold hover:bg-surface-dim transition-all flex items-center gap-1" href="#become-chef">
+<span class="material-symbols-outlined text-sm">skillet</span>
+              মহিলা উদ্যোক্তা হন
+            </a>
+</div>
+</div>
+<!-- Right Hero Visual Collage -->
+<div class="lg:col-span-5 relative">
+<div class="relative mx-auto max-w-md lg:max-w-none">
+<!-- Main Hero Image Frame -->
+<div class="rounded-3xl overflow-hidden shadow-xl bg-surface-container-lowest">
+<img class="w-full h-96 object-cover" data-alt="Traditional authentic Bengali hot lunch thali spread photographed overhead in soft warm sunlit kitchen. Steaming aromatic Kalijira rice in terracotta matir bowl, mustard hilsa fish curry Shorshe Ilish, golden lentil patla dal in stainless katori, spicy red mashed potato alu bhorta with dried chili garnish, fresh lemon wedge, arranged on eco-friendly banana leaf with brass cutlery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2jDcC7J5S6ICrehYERi62oR68_StW7AH0oixyX1VIb17xtCa27LKfPZmfu2lzH3ZWQs5Lr7bZezi_DPumluTQ0NPvfP4ZqU2fDIz7lgoRFl4gtFTaAxWHmhHsHVhrryUffEAKYhggcdtg-pP7_jxFum8vmPlwmxnvNxYjD8587L6TLl-wgWG-iD3qwLLjA7kiQtYX6aiSC01I4flonc3SGrwmFLV4jw3w8YGsRTg"/>
+</div>
+<!-- Floating Stamp Card: Maa's Touch -->
+<div class="absolute -bottom-6 -left-6 bg-surface-container-lowest p-space-md rounded-2xl shadow-xl flex items-center gap-space-md max-w-xs">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-2xl">sentiment_satisfied_alt</span>
+</div>
+<div>
+<p class="font-title-sm text-title-sm font-bold text-on-surface">Pure Mustard Oil</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Zero synthetic food color &amp; no industrial tasting salt.</p>
+</div>
+</div>
+<!-- Floating Top Right Verified Tag -->
+<div class="absolute -top-4 -right-4 bg-tertiary-container text-on-tertiary px-space-md py-space-xs rounded-full shadow-lg flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary-fixed text-base">verified</span>
+<span class="font-label-sm text-label-sm font-bold">100% Home Kitchen Inspected</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Trust Stats Banner Grid -->
+<div class="mt-space-xl pt-space-lg rounded-2xl bg-surface-container-lowest p-space-lg shadow-sm grid grid-cols-2 md:grid-cols-4 gap-space-lg">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-2xl">star</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold leading-none">4.9 / 5</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Average Meal Rating</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl">soup_kitchen</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold leading-none">320+ Cooks</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Verified Mothers in Dhaka</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl">moped</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold leading-none">120,000+</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Hot Meals Delivered</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-2xl">clean_hands</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold leading-none">100% Audited</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Safe Water &amp; Clean Kitchen</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================== SECTION 1: TODAY'S SPECIAL LUNCH & DINNER ======================== -->
+<section class="w-full py-space-xl bg-surface" id="todays-specials">
+<div class="max-w-7xl mx-auto px-margin-desktop">
+<!-- Section Header with Live Dispatch Countdown -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div>
+<div class="flex items-center gap-space-xs text-primary mb-1">
+<span class="material-symbols-outlined text-base">nest_clock_farsight_analog</span>
+<span class="font-label-md text-label-md uppercase tracking-wider font-bold">Cooked Fresh Twice Daily</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">
+            Today's Handcrafted Menu
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+            Lunch window: 12:30 PM – 2:00 PM • Dinner dispatch: 7:30 PM – 9:30 PM
+          </p>
+</div>
+<!-- Live Countdown Widget -->
+<div class="flex items-center gap-space-sm bg-secondary-fixed/50 px-space-md py-space-xs rounded-2xl flex-shrink-0">
+<span class="material-symbols-outlined text-secondary animate-pulse">timer</span>
+<div class="text-left">
+<span class="font-label-sm text-label-sm text-on-secondary-fixed block font-medium">Lunch Order Cutoff In:</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">42m : 18s</span>
+</div>
+</div>
+</div>
+<!-- Category Filter Pills -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-space-xs mb-space-lg no-scrollbar">
+<button class="px-space-md py-space-xs rounded-full bg-primary text-on-primary font-title-sm text-title-sm font-semibold flex-shrink-0 shadow-sm">All Specials</button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-high text-on-surface font-title-sm text-title-sm hover:bg-surface-container flex-shrink-0">Student Budget (৳80 - ৳120)</button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-high text-on-surface font-title-sm text-title-sm hover:bg-surface-container flex-shrink-0">Traditional Fish &amp; Meat</button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-high text-on-surface font-title-sm text-title-sm hover:bg-surface-container flex-shrink-0">Bhorta &amp; Dal Thali</button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-high text-on-surface font-title-sm text-title-sm hover:bg-surface-container flex-shrink-0">Diabetic &amp; Low-Oil Steam</button>
+</div>
+<!-- Meal Cards Grid (4 bespoke items) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- Dish Card 1: Rui Kalia Thali -->
+<div class="flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all group">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Traditional Bengali Rui Macher Kalia fish curry with thick onion and yogurt gravy served in a vintage porcelain dish, garnished with coriander and fresh green chili, accompanied by hot steamed rice and lemon slice." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAO32ivRNmWcpLUKmNVEicRhX_ydnYyZEbUgfgb8OY4zKxsdvu_6j5vlP7dU5eXaxhFa3cK-toFYsJiPGKKzDJIAI0NMfQwbP5FZeJdXVZ2ysLjTp5U-e8aHzENLY3U-AiGi-HZPwRyAA0-cPfPRF6LfQ86QCha6YWHmjeiGrNulQFqSnAIH0YeczJn0HMrcdzvpx-mlWx3yE1aML6dYHj7shSvomvLLzzfP--LO4"/>
+<span class="absolute top-space-xs left-space-xs px-space-sm py-1 rounded-full bg-tertiary-container text-on-tertiary font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">local_fire_department</span> Hot Batch #2
+            </span>
+<button class="absolute top-space-xs right-space-xs w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-primary flex items-center justify-center hover:bg-surface-container-lowest">
+<span class="material-symbols-outlined text-lg">favorite</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">verified</span> Certified Home
+                </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-0.5">
+<span class="material-symbols-outlined text-xs text-secondary fill-current" style="font-variation-settings: 'FILL' 1;">star</span> 4.9 (84)
+                </span>
+</div>
+<h3 class="font-headline-sm text-title-md text-on-surface font-bold mt-1 group-hover:text-primary transition-colors">
+                Goddess Rui Macher Kalia &amp; Dal
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1">
+                Fresh Padma Rui fish cut, light brown onion gravy, aromatic gorom moshla, steaming Atash rice &amp; lebu.
+              </p>
+</div>
+<div class="pt-space-xs border-t-0 flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-6 h-6 rounded-full bg-secondary-fixed text-primary font-bold text-xs flex items-center justify-center">N</div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium truncate max-w-[110px]">Nasreen Khala</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-currency-display text-currency-display text-primary font-bold">৳140</span>
+</div>
+</div>
+<button class="w-full py-space-xs rounded-xl bg-primary text-on-primary font-title-sm text-title-sm font-semibold hover:bg-primary-container transition-all active:scale-95 flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-base">add_shopping_cart</span>
+              Add to Meal
+            </button>
+</div>
+</div>
+<!-- Dish Card 2: 5-Bhorta Feast Thali -->
+<div class="flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all group">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Traditional Dhaka 5-item Bhorta platter on banana leaf featuring Alu Bhorta, Begun Bhorta roasted eggplant, shutki bhorta dried fish mash, kalojira black cumin mash, thick moong dal, served with fragrant shada bhat." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXIn8sEAik3hzwoKzxUDq5IA7bG0IxOnK9vJlArEUvUI9trSiOl_S_Qs0XCFy-3IvOsu7yHRwGIMQBoxK09cReR1AfQVVxJpF4hfHH324Zo9wlIwByWZu83JdI0gDbep55MHGAJwGqCR4Y-opMwICOD33S_5CDYoRp03rFZ3AtDbmvNNfIM1PGnkPapN35Ks5GSFYzUfHveK7bmBYBXHv6SlZ1UCB2viePFKTKxfU"/>
+<span class="absolute top-space-xs left-space-xs px-space-sm py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">local_fire_department</span> Maa's Special
+            </span>
+<button class="absolute top-space-xs right-space-xs w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-primary flex items-center justify-center hover:bg-surface-container-lowest">
+<span class="material-symbols-outlined text-lg">favorite</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">verified</span> Block D, Bashundhara
+                </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-0.5">
+<span class="material-symbols-outlined text-xs text-secondary fill-current" style="font-variation-settings: 'FILL' 1;">star</span> 5.0 (132)
+                </span>
+</div>
+<h3 class="font-headline-sm text-title-md text-on-surface font-bold mt-1 group-hover:text-primary transition-colors">
+                5-Item Pure Mustard Bhorta Thali
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1">
+                Alu, Begun, Kalijira, Chingri &amp; Tomato mash with red dried chili, unlimited Tok Dal, and miniket bhat.
+              </p>
+</div>
+<div class="pt-space-xs border-t-0 flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-6 h-6 rounded-full bg-primary-fixed text-primary font-bold text-xs flex items-center justify-center">R</div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium truncate max-w-[110px]">Rehana Begum</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-currency-display text-currency-display text-primary font-bold">৳110</span>
+</div>
+</div>
+<button class="w-full py-space-xs rounded-xl bg-primary text-on-primary font-title-sm text-title-sm font-semibold hover:bg-primary-container transition-all active:scale-95 flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-base">add_shopping_cart</span>
+              Add to Meal
+            </button>
+</div>
+</div>
+<!-- Dish Card 3: Morog Polao Festive -->
+<div class="flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all group">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Traditional Old Dhaka home style Morog Polao cooked with pure ghee, tender chicken leg quarter, beresta crispy fried onions, boiled egg, served with cool cucumber tomato salata in a terracotta earthen bowl." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8AjY4LWObXPI7GdhyCOz8qHKKNdgy4NfdQP7P3PM0isnlSg1aTjDjix_wyHw7LfnVjMxXzEZQaDaouqGW0RRsh8pYyTkRarXF4R06cU8c4uKBjk0gwwfF3Gn8TUiHiXpYrG-vSPE-_xQjME3TbtUlMzO6zsQo17iLZWuUNJBdQQjaYncKf-egRIqTDcIePGck2xLptXQl7xVC0xEnMzhsgcvFMXQ-KDbJwvFRodY"/>
+<span class="absolute top-space-xs left-space-xs px-space-sm py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">grade</span> Friday Favorite
+            </span>
+<button class="absolute top-space-xs right-space-xs w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-primary flex items-center justify-center hover:bg-surface-container-lowest">
+<span class="material-symbols-outlined text-lg">favorite</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">verified</span> Block C, Bashundhara
+                </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-0.5">
+<span class="material-symbols-outlined text-xs text-secondary fill-current" style="font-variation-settings: 'FILL' 1;">star</span> 4.95 (210)
+                </span>
+</div>
+<h3 class="font-headline-sm text-title-md text-on-surface font-bold mt-1 group-hover:text-primary transition-colors">
+                Deshi Ghee Morog Polao &amp; Dim
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1">
+                Chinigura rice, quarter desi chicken marinated in homemade sour yogurt, golden beresta and spicy egg.
+              </p>
+</div>
+<div class="pt-space-xs border-t-0 flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-6 h-6 rounded-full bg-secondary-fixed text-primary font-bold text-xs flex items-center justify-center">F</div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium truncate max-w-[110px]">Fatema Zohra</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-currency-display text-currency-display text-primary font-bold">৳180</span>
+</div>
+</div>
+<button class="w-full py-space-xs rounded-xl bg-primary text-on-primary font-title-sm text-title-sm font-semibold hover:bg-primary-container transition-all active:scale-95 flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-base">add_shopping_cart</span>
+              Add to Meal
+            </button>
+</div>
+</div>
+<!-- Dish Card 4: Daily Student Dim Bhuna Budget Thali -->
+<div class="flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all group">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Hearty student budget meal containing two fried boiled eggs in thick caramelized onion bhuna gravy, fragrant yellow lentil dal, spicy alu bhorta, hot white rice and green chili on a simple clean stainless tiffin plate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtSGVqzilar46A2t4SaK7SKkK_iOqBHCr_YZQpDyjPrbPil46dMd4IzthhhmD1-nsV6k7ueen71lIMoW98dpOP5MbF3QTG4xS_MlUUov3Y8ECw8xfvXXuBi2HeelrB6tNZCiw-yaTZbbDOdw7pAkaFMqQqLnIF46_ANp2owNMgzbthv5Cu0iZNz2LmIZN4HLkHAZUO-0ZFdmFU7YmYit8n5Nl1DQAm3YcOKjoQNGo"/>
+<span class="absolute top-space-xs left-space-xs px-space-sm py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">savings</span> Under ৳99
+            </span>
+<button class="absolute top-space-xs right-space-xs w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-primary flex items-center justify-center hover:bg-surface-container-lowest">
+<span class="material-symbols-outlined text-lg">favorite</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">verified</span> Block I, Near NSU
+                </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-0.5">
+<span class="material-symbols-outlined text-xs text-secondary fill-current" style="font-variation-settings: 'FILL' 1;">star</span> 4.88 (430)
+                </span>
+</div>
+<h3 class="font-headline-sm text-title-md text-on-surface font-bold mt-1 group-hover:text-primary transition-colors">
+                Shada Bhat + Double Dim Bhuna
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1">
+                2 Farm Fresh Eggs Bhuna, unlimited Patla Moong Dal, Alu Bhorta, crispy Morich fried in mustard oil.
+              </p>
+</div>
+<div class="pt-space-xs border-t-0 flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-6 h-6 rounded-full bg-tertiary-fixed text-tertiary font-bold text-xs flex items-center justify-center">S</div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium truncate max-w-[110px]">Shireen Apa</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-currency-display text-currency-display text-primary font-bold">৳95</span>
+</div>
+</div>
+<button class="w-full py-space-xs rounded-xl bg-primary text-on-primary font-title-sm text-title-sm font-semibold hover:bg-primary-container transition-all active:scale-95 flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-base">add_shopping_cart</span>
+              Add to Meal
+            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================== SECTION 2: BUDGET-FRIENDLY STUDENT MESS MEALS (UNDER ৳99) ======================== -->
+<section class="w-full py-space-xl bg-surface-container-low" id="student-combos">
+<div class="max-w-7xl mx-auto px-margin-desktop">
+<div class="rounded-3xl bg-secondary-fixed/30 p-space-lg md:p-space-xl relative overflow-hidden shadow-sm">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg mb-space-lg">
+<div class="max-w-2xl">
+<span class="px-space-md py-space-xs rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold uppercase tracking-wider inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">school</span>
+              NSU • IUB • AIUB &amp; Bachelor Mess Special
+            </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold mt-space-xs">
+              Maa's Meal on a Student Budget (Under ৳99)
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Stop eating roadside dal-puri or oily mess khabar that triggers acidity. Get nutritious, fresh hot meals prepared daily by mother chefs who treat you like their own sons and daughters.
+            </p>
+</div>
+<div class="bg-surface-container-lowest px-space-lg py-space-md rounded-2xl shadow-sm flex flex-col items-center justify-center text-center">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Monthly Mess Pass</span>
+<span class="font-headline-lg text-headline-lg text-primary font-bold">৳ 2,450<span class="text-xs font-normal text-on-surface-variant">/mo</span></span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Lunch + Dinner (60 Meals)</span>
+<a class="mt-2 text-primary font-label-md text-label-md font-bold underline" href="#">Check Subscription →</a>
+</div>
+</div>
+<!-- Student Combos Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Student Combo 1 -->
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm font-bold">Mess Starter</span>
+<span class="font-currency-display text-headline-sm text-primary font-bold">৳ 85</span>
+</div>
+<h4 class="font-headline-sm text-title-md text-on-surface font-bold">
+                Shada Bhat + Dim Bhuna + Patla Dal + Alu Bhorta
+              </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                The unbeatable comfort staple. Generous serving of boiled rice, farm egg in caramelized onion sauce, tempered garlic dal, and fresh red-chili alu bhorta.
+              </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">soup_kitchen</span> Ready in 15 mins
+              </span>
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-high text-on-surface font-title-sm text-title-sm font-semibold hover:bg-primary hover:text-on-primary transition-all">Order ৳85</button>
+</div>
+</div>
+<!-- Student Combo 2 -->
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold">Rainy Day Special</span>
+<span class="font-currency-display text-headline-sm text-primary font-bold">৳ 95</span>
+</div>
+<h4 class="font-headline-sm text-title-md text-on-surface font-bold">
+                Bhoger Khichuri + Dim Posto + Aamer Achar
+              </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Yellow moong dal and chinigura rice khichuri lightly spiced with cumin &amp; ginger, fried boiled egg in mild poppy-seed gravy, and spicy mango pickle.
+              </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">verified</span> Most Loved
+              </span>
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-high text-on-surface font-title-sm text-title-sm font-semibold hover:bg-primary hover:text-on-primary transition-all">Order ৳95</button>
+</div>
+</div>
+<!-- Student Combo 3 -->
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold">Deshi Macher Jhol</span>
+<span class="font-currency-display text-headline-sm text-primary font-bold">৳ 120</span>
+</div>
+<h4 class="font-headline-sm text-title-md text-on-surface font-bold">
+                Pangash or Rui Fish Meal + Shobji + Bhat
+              </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Light turmeric-cumin fish curry with potatoes, seasonal green vegetable labra (pui shaak or kumro), fragrant rice and lemon slice. Zero synthetic spices.
+              </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">favorite</span> 100% Halal
+              </span>
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-high text-on-surface font-title-sm text-title-sm font-semibold hover:bg-primary hover:text-on-primary transition-all">Order ৳120</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================== SECTION 3: MEET OUR STAR HOME CHEFS (WOMEN EMPOWERMENT) ======================== -->
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div>
+<span class="font-label-md text-label-md uppercase tracking-wider font-bold text-secondary">Mothers Empowering Families</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">
+            Meet Our Star Home Chefs
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+            Every meal you enjoy provides financial independence to passionate women cooks in your neighborhood.
+          </p>
+</div>
+<a class="px-space-md py-space-xs rounded-full bg-surface-container-high text-primary font-title-sm text-title-sm font-semibold hover:bg-surface-dim transition-all flex items-center gap-1 self-start md:self-auto" href="#">
+<span>View All 320+ Kitchens</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+</div>
+<!-- Chef Spotlight Cards Bento -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Chef 1: Nasreen Sultana -->
+<div class="rounded-3xl bg-surface-container-lowest p-space-lg shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-center gap-space-md mb-space-md">
+<div class="relative w-16 h-16 rounded-2xl overflow-hidden shadow-sm flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Portrait of a smiling Bangladeshi mother chef Nasreen Sultana wearing a traditional modest cotton sari and clean kitchen apron, holding a fresh wooden cooking ladle inside her tidy Dhaka home kitchen with spices in glass jars behind her." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyfl1PdYRpgP-54deuQP49cu1ySZVf8nZWoyh4yvEMFuP3MTaxfeTvdsd1yR_hdyuhZc3uKVnRL8B5nLw9Mt9sL5ddySw0GBdUbDUHmKCay7p1UqxKJAXuf6vATftorEYxLhqApcUZAP5sZjz-dauH6btv5v0q0s7CNL0HgMdVh9DRMHdFM4YmKJ5SSmq76uML1QNfX8WpTNH07-dKUmjxaciUDTyvXNsWY0MOq3E"/>
+<span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-tertiary border-2 border-surface-container-lowest"></span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-headline-sm text-title-md text-on-surface font-bold">Nasreen Sultana</h4>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-primary">location_on</span> Block C, Bashundhara R/A
+                </span>
+<span class="font-label-sm text-label-sm text-tertiary font-bold mt-0.5">Earns ৳38,000 / month</span>
+</div>
+</div>
+<div class="p-space-xs rounded-xl bg-surface-container-low mb-space-sm">
+<div class="flex items-center justify-between text-on-surface font-label-sm text-label-sm py-0.5">
+<span>Clean Water Audit:</span>
+<span class="font-bold text-tertiary">100% RO Filtered</span>
+</div>
+<div class="flex items-center justify-between text-on-surface font-label-sm text-label-sm py-0.5">
+<span>Clean Kitchen Score:</span>
+<span class="font-bold text-primary">99.4% Verified</span>
+</div>
+<div class="flex items-center justify-between text-on-surface font-label-sm text-label-sm py-0.5">
+<span>Total Meals Served:</span>
+<span class="font-bold text-on-surface">4,280+ Tiffins</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              "Famous for Sylheti Satkora Beef &amp; authentic River Macher Jhol. Her monthly earnings fully sponsor her daughter's higher secondary tuition fees."
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-primary font-bold">Today: 18 Meals Left</span>
+<button class="px-space-md py-space-xs rounded-xl bg-primary text-on-primary font-title-sm text-title-sm font-semibold hover:bg-primary-container">View Menu</button>
+</div>
+</div>
+<!-- Chef 2: Fatema Zohra -->
+<div class="rounded-3xl bg-surface-container-lowest p-space-lg shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-center gap-space-md mb-space-md">
+<div class="relative w-16 h-16 rounded-2xl overflow-hidden shadow-sm flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Portrait of an experienced cheerful Bangladeshi home chef Fatema Zohra smiling warmly in her clean Dhaka home kitchen, wearing a neat pastel hijab and clean chef apron, garnishing a traditional clay biryani handi." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAJN1gLGK0RfwnJjJYH24o6-fewHW5mDjcG0nGUDIGLwJWPKxZMBnT41gxA--bEdygQdrtkT0KPZsMGRne7OB1nl3LLA4ncfQeUXB5a37mabaxvEycXQ-bSUCDemyLFHTWIUMXTyUHn0fVDt9m8Eg5TBb5N3vDvZmGMIdeUlFFPGfJEE-158LEa6fgq44wElHMJuLWOuNRlKLjrv0jZ7GcxWmycFGCic-1xAGDsng"/>
+<span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-tertiary border-2 border-surface-container-lowest"></span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-headline-sm text-title-md text-on-surface font-bold">Fatema Zohra</h4>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-primary">location_on</span> Block F, Bashundhara R/A
+                </span>
+<span class="font-label-sm text-label-sm text-tertiary font-bold mt-0.5">Mother of 2 NSU students</span>
+</div>
+</div>
+<div class="p-space-xs rounded-xl bg-surface-container-low mb-space-sm">
+<div class="flex items-center justify-between text-on-surface font-label-sm text-label-sm py-0.5">
+<span>Clean Water Audit:</span>
+<span class="font-bold text-tertiary">Boiled + UV Safe</span>
+</div>
+<div class="flex items-center justify-between text-on-surface font-label-sm text-label-sm py-0.5">
+<span>Clean Kitchen Score:</span>
+<span class="font-bold text-primary">98.8% Verified</span>
+</div>
+<div class="flex items-center justify-between text-on-surface font-label-sm text-label-sm py-0.5">
+<span>Total Meals Served:</span>
+<span class="font-bold text-on-surface">5,820+ Tiffins</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              "Master of the iconic 7-Item Bhorta Platter &amp; light celebratory Old Dhaka style Kacchi. Her hygiene standards resemble a 5-star kitchen with home warmth."
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-primary font-bold">Today: 12 Meals Left</span>
+<button class="px-space-md py-space-xs rounded-xl bg-primary text-on-primary font-title-sm text-title-sm font-semibold hover:bg-primary-container">View Menu</button>
+</div>
+</div>
+<!-- Chef 3: Rokeya Begum -->
+<div class="rounded-3xl bg-surface-container-lowest p-space-lg shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-center gap-space-md mb-space-md">
+<div class="relative w-16 h-16 rounded-2xl overflow-hidden shadow-sm flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Portrait of an experienced senior Bangladeshi home chef Rokeya Begum smiling graciously in her spotless home kitchen, holding fresh green coriander and vegetables, wearing a traditional cotton saree." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1sROhzFyhh0_0srO4pXRGx514lHTUCNp-V-jKwN0LkP9hI9pnOpEU5UFnvPjJfBH7QlqvPsWlZ-ZP5ruY35SZ3tyCfckUqes9Ua1FpNvGmXKG7oinRxa42zs0s8b75buw9jSQyVtoXaGAY684M8r0FAFRvftt2_fkeYD2wvcjOlMQmhVgqifa3oiTfoExIXd5v00fvzOlorQqNm1GoI4T8cJCeqsk_NX7288QRx0"/>
+<span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-tertiary border-2 border-surface-container-lowest"></span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-headline-sm text-title-md text-on-surface font-bold">Rokeya Begum</h4>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-primary">location_on</span> Block B, Bashundhara R/A
+                </span>
+<span class="font-label-sm text-label-sm text-tertiary font-bold mt-0.5">Low-Sodium Specialist</span>
+</div>
+</div>
+<div class="p-space-xs rounded-xl bg-surface-container-low mb-space-sm">
+<div class="flex items-center justify-between text-on-surface font-label-sm text-label-sm py-0.5">
+<span>Oil Standard:</span>
+<span class="font-bold text-tertiary">&lt; 1.5 tsp per meal</span>
+</div>
+<div class="flex items-center justify-between text-on-surface font-label-sm text-label-sm py-0.5">
+<span>Clean Kitchen Score:</span>
+<span class="font-bold text-primary">100% Audited</span>
+</div>
+<div class="flex items-center justify-between text-on-surface font-label-sm text-label-sm py-0.5">
+<span>Total Meals Served:</span>
+<span class="font-bold text-on-surface">3,490+ Tiffins</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              "Specializes in diabetic-friendly low-oil steam meals, stewed papaya with mola mach, and organic red unpolished rice thalis for seniors and fitness enthusiasts."
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-primary font-bold">Today: 6 Meals Left</span>
+<button class="px-space-md py-space-xs rounded-xl bg-primary text-on-primary font-title-sm text-title-sm font-semibold hover:bg-primary-container">View Menu</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================== SECTION 4: HOW GHORER RANNA WORKS (4-STEP FLOW) ======================== -->
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-margin-desktop text-center">
+<span class="font-label-md text-label-md uppercase tracking-wider font-bold text-primary">Effortless &amp; Transparent</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold mt-1">
+        How Ghorer Ranna Works
+      </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto mt-2">
+        From a mother's kitchen right to your mess or dining table in 4 simple steps.
+      </p>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg mt-space-xl text-left">
+<!-- Step 1 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm relative flex flex-col justify-between">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed text-primary font-display-lg text-headline-sm flex items-center justify-center font-bold mb-space-md">
+            01
+          </div>
+<div>
+<h4 class="font-headline-sm text-title-md text-on-surface font-bold">Pick Area &amp; Home Chef</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Select your block in Bashundhara, Mirpur, or Dhanmondi to view active neighborhood mothers cooking today.
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center gap-1 text-primary font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-sm">explore</span> 320+ Active Kitchens
+          </div>
+</div>
+<!-- Step 2 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm relative flex flex-col justify-between">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed text-primary font-display-lg text-headline-sm flex items-center justify-center font-bold mb-space-md">
+            02
+          </div>
+<div>
+<h4 class="font-headline-sm text-title-md text-on-surface font-bold">Daily Dish or Tiffin Pass</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Order one-off for lunch or dinner, or subscribe to monthly mess packages with pause/resume flexibility during exams.
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center gap-1 text-primary font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-sm">event_repeat</span> Flexible Meal Pause
+          </div>
+</div>
+<!-- Step 3 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm relative flex flex-col justify-between">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed text-primary font-display-lg text-headline-sm flex items-center justify-center font-bold mb-space-md">
+            03
+          </div>
+<div>
+<h4 class="font-headline-sm text-title-md text-on-surface font-bold">Cooked in Small Batches</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Each mother cooks only 10-25 boxes to preserve hygiene, authenticity, and avoid large commercial reheating.
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center gap-1 text-tertiary font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-sm">verified</span> No Industrial Preservatives
+          </div>
+</div>
+<!-- Step 4 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm relative flex flex-col justify-between">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed text-primary font-display-lg text-headline-sm flex items-center justify-center font-bold mb-space-md">
+            04
+          </div>
+<div>
+<h4 class="font-headline-sm text-title-md text-on-surface font-bold">Hot Eco-Tiffin Delivery</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Riders pick up straight from kitchen dispatch and deliver steaming hot in thermal containers right to your mess door.
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center gap-1 text-primary font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-sm">schedule</span> Guaranteed Timely Lunch
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================== SECTION 5: 7-POINT FOOD SAFETY & HYGIENE PROMISE ======================== -->
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold uppercase self-start">
+            Maternal Trust Guarantee
+          </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold leading-tight">
+            Our 7-Point Kitchen Hygiene Promise
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Unlike commercial hotel kitchens hidden behind murky curtains, every kitchen in Ghorer Ranna is audited monthly by our dedicated inspection team. We don't serve what we wouldn't feed our own children.
+          </p>
+<!-- Hygiene inspection metric graphic -->
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex items-center gap-space-md">
+<div class="w-16 h-16 rounded-full bg-tertiary-fixed/40 flex items-center justify-center text-tertiary flex-shrink-0">
+<span class="material-symbols-outlined text-3xl">health_and_safety</span>
+</div>
+<div>
+<p class="font-title-sm text-title-sm font-bold text-on-surface">BSTI &amp; Ghorer Ranna Verified</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Surprise monthly hygiene audits with water quality testing.</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<!-- Point 1 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-2xl flex-shrink-0">water_drop</span>
+<div>
+<h4 class="font-title-sm text-title-sm font-bold text-on-surface">100% Filtered RO Water</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                  All cooking, rice boiling, and vegetable washing uses multi-stage filtered purified water.
+                </p>
+</div>
+</div>
+<!-- Point 2 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-2xl flex-shrink-0">nutrition</span>
+<div>
+<h4 class="font-title-sm text-title-sm font-bold text-on-surface">Pure Mustard &amp; Fresh Oil</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                  Zero burnt re-used oil. Only pure golden mustard oil and certified fresh soybean oil.
+                </p>
+</div>
+</div>
+<!-- Point 3 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-2xl flex-shrink-0">block</span>
+<div>
+<h4 class="font-title-sm text-title-sm font-bold text-on-surface">No Artificial Tasting Salt</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                  Completely MSG-free, no industrial food dyes, no harmful synthetic meat tenderizers.
+                </p>
+</div>
+</div>
+<!-- Point 4 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-2xl flex-shrink-0">inventory_2</span>
+<div>
+<h4 class="font-title-sm text-title-sm font-bold text-on-surface">Food-Grade Packaging</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                  Thermal insulated sealed kraft boxes or stainless-steel returnable tiffins for zero plastic leeching.
+                </p>
+</div>
+</div>
+<!-- Point 5 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-2xl flex-shrink-0">wash</span>
+<div>
+<h4 class="font-title-sm text-title-sm font-bold text-on-surface">Double Handwash Protocol</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                  Chefs wear hairnets, clean aprons, and follow strict hand sanitization before food prep.
+                </p>
+</div>
+</div>
+<!-- Point 6 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-2xl flex-shrink-0">task_alt</span>
+<div>
+<h4 class="font-title-sm text-title-sm font-bold text-on-surface">Daily Bazaar Fresh</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                  Fish and vegetables procured fresh every morning from local raw markets (*Kacha Bazaar*).
+                </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================== SECTION 6: EMPOWERING DHAKA'S WOMEN ("BECOME A HOME CHEF") ======================== -->
+<section class="w-full py-space-xl bg-surface-container-low" id="become-chef">
+<div class="max-w-7xl mx-auto px-margin-desktop">
+<div class="rounded-3xl bg-primary text-on-primary p-space-lg md:p-space-xl relative overflow-hidden shadow-xl">
+<!-- Decorative patterned circles -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-primary-container opacity-40 blur-2xl pointer-events-none"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center relative z-10">
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<span class="px-space-md py-space-xs rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold uppercase self-start">
+              মহিলা উদ্যোক্তা উদ্যোগ • Women Empowerment
+            </span>
+<h2 class="font-headline-lg text-headline-lg font-bold leading-tight">
+              Turn Your Cooking Passion Into Financial Independence
+            </h2>
+<p class="font-body-lg text-body-lg text-on-primary/90 max-w-xl">
+              Cook directly from the comfort of your own home kitchen. Set your own daily menu, choose your convenient cooking hours, and earn up to <strong class="underline decoration-secondary">৳45,000+ monthly</strong> while feeding loving students and professionals in Dhaka.
+            </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md pt-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary-fixed text-xl">check_circle</span>
+<span class="font-title-sm text-title-sm font-semibold">Zero Joining Fee</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary-fixed text-xl">check_circle</span>
+<span class="font-title-sm text-title-sm font-semibold">Packaging Supplied</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary-fixed text-xl">check_circle</span>
+<span class="font-title-sm text-title-sm font-semibold">Weekly bKash Payout</span>
+</div>
+</div>
+<div class="pt-space-sm flex flex-wrap items-center gap-space-md">
+<button class="px-space-xl py-space-md rounded-2xl bg-secondary-fixed text-on-secondary-fixed font-title-sm text-title-sm font-bold hover:bg-secondary-fixed-dim transition-all shadow-md active:scale-95 flex items-center gap-space-xs" type="button">
+<span>Apply as Home Chef in 3 Minutes</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+<a class="font-title-sm text-title-sm underline text-on-primary hover:text-secondary-fixed transition-colors" href="#">
+                Call Chef Helpline: 01700-GHORER
+              </a>
+</div>
+</div>
+<!-- Chef Registration Mini Card Showcase -->
+<div class="lg:col-span-5 bg-surface-container-lowest text-on-surface rounded-2xl p-space-lg shadow-lg">
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary">Quick Chef Registration</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 mb-space-md">
+              Start earning by next week. Fill basic details &amp; our female representative will visit your kitchen.
+            </p>
+<form class="flex flex-col gap-space-sm" onsubmit="event.preventDefault(); alert('ধন্যবাদ! আপনার আবেদন জমা হয়েছে। আমাদের প্রতিনিধি ২৪ ঘণ্টার মধ্যে যোগাযোগ করবেন।');">
+<div>
+<label class="font-label-sm text-label-sm text-on-surface font-semibold block mb-1">Your Full Name (আপনার নাম)</label>
+<input class="w-full px-space-md py-space-xs rounded-xl bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" placeholder="e.g. Salma Khatun" required="" type="text"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface font-semibold block mb-1">Mobile / bKash Number</label>
+<input class="w-full px-space-md py-space-xs rounded-xl bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" placeholder="017XXXXXXXX" required="" type="tel"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface font-semibold block mb-1">Dhaka Area / Block</label>
+<select class="w-full px-space-md py-space-xs rounded-xl bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary">
+<option>Bashundhara R/A (Block A to M)</option>
+<option>Mirpur (DOHS &amp; Sec 1-14)</option>
+<option>Dhanmondi / Mohammadpur</option>
+<option>Uttara (Sectors 1-14)</option>
+<option>Banani &amp; Gulshan</option>
+</select>
+</div>
+<button class="w-full mt-2 py-space-sm rounded-xl bg-primary text-on-primary font-title-sm text-title-sm font-bold hover:bg-primary-container transition-all" type="submit">
+                Submit Application (আবেদন করুন)
+              </button>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================== SECTION 7: REAL CUSTOMER STORIES & BACHELOR TESTIMONIALS ======================== -->
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-margin-desktop">
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<span class="font-label-md text-label-md uppercase tracking-wider font-bold text-primary">Nostalgia &amp; Good Health</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold mt-1">
+          Loved by Students &amp; Bachelors
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+          Real stories from Dhaka residents who cured their homesickness and said goodbye to messy hotel food.
+        </p>
+</div>
+<!-- Testimonial Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Story 1 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-center gap-1 text-secondary mb-space-sm">
+<span class="material-symbols-outlined text-sm fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+              "Living in a bachelor mess in Bashundhara Block D, I suffered from acute gastric troubles eating spicy restaurant food for 6 months. Ghorer Ranna saved my health. Nasreen Aunty's Dim Bhuna and Tok Dal reminds me of my mother back home in Bogura."
+            </p>
+</div>
+<div class="mt-space-lg pt-space-xs flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center font-bold text-primary">T</div>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm font-bold text-on-surface">Tanvir Ahmed</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">CSE Student, North South University (NSU)</span>
+</div>
+</div>
+</div>
+<!-- Story 2 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-center gap-1 text-secondary mb-space-sm">
+<span class="material-symbols-outlined text-sm fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+              "Both my husband and I work 10-hour shifts in IT and corporate banking. Cooking everyday was burning us out. The monthly tiffin pass with low-oil Rui Macher Jhol and Bhorta delivers right at 1:15 PM every weekday without fail."
+            </p>
+</div>
+<div class="mt-space-lg pt-space-xs flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-primary">N</div>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm font-bold text-on-surface">Nabila Farhin</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Lead UI Designer, Banani</span>
+</div>
+</div>
+</div>
+<!-- Story 3 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-center gap-1 text-secondary mb-space-sm">
+<span class="material-symbols-outlined text-sm fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+              "For ৳85 - ৳95 per meal, this is cheaper than cooking in our mess with maid expenses and gas cylinder hassles. Plus, every meal is prepared with pure mustard oil so I don't feel lethargic during afternoon study sessions."
+            </p>
+</div>
+<div class="mt-space-lg pt-space-xs flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center font-bold text-tertiary">S</div>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm font-bold text-on-surface">Shahriar Kabir</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">BBA Student, Independent University (IUB)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================== BOTTOM STICKY FLOATING CART BAR (MOBILE/TABLET CONVENIENCE) ======================== -->
+<div class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-11/12 max-w-md bg-inverse-surface text-inverse-on-surface p-space-xs pl-space-md pr-space-xs rounded-full shadow-2xl flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold text-xs">
+        1
+      </div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-inverse-on-surface/80">Lunch Order</span>
+<span class="font-title-sm text-title-sm font-bold text-inverse-on-surface">৳ 140 (Rui Kalia)</span>
+</div>
+</div>
+<a class="px-space-md py-space-xs rounded-full bg-primary text-on-primary font-title-sm text-title-sm font-semibold hover:bg-primary-container transition-all flex items-center gap-1 shadow-sm" href="#">
+<span>View Tiffin</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+</div>
+</div></main><footer class="w-full bg-surface-container-low text-on-surface pt-space-xl pb-space-lg shadow-[0_-1px_8px_rgba(98,48,20,0.03)]"><div class="max-w-7xl mx-auto px-margin-desktop"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl pb-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-md pr-space-md"><div class="flex items-center gap-space-sm"><img alt="Ghorer Ranna Official Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBbRAORshZ2t81R17hnFyXt6-WN589EFzL3K7aETBObztitoEGARu2weLgDG-lq9H-Qtewu_nLNsVkVM0UQn_aJvbncw5-MwxzlwcC76UGrracRQUFHCI71niEW7qGnijIGSKMliIuL1xMtdwZrhO6PlIBc0_3n2l4vupL6x93fr57K0Zm0JBmeFIv2knT_LkvIbKUlsPczqTvX1X5UWL353JGXm6TgXNYLi-Uo2nr1"/><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">GHORER RANNA</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-md">Empowering 5,000+ local women home chefs across Dhaka while serving wholesome, pure mustard-oil cooked hygienic meals to university students, bachelors, and working families.</p><div class="flex flex-wrap gap-space-xs mt-space-sm"><span class="inline-flex items-center gap-1 px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm"><span class="material-symbols-outlined text-xs">verified</span>100% Halal Meat</span><span class="inline-flex items-center gap-1 px-space-sm py-space-xs rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"><span class="material-symbols-outlined text-xs">health_and_safety</span>Maa-Certified Hygiene</span><span class="inline-flex items-center gap-1 px-space-sm py-space-xs rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm"><span class="material-symbols-outlined text-xs">takeout_dining</span>Eco Stainless Tiffins</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-title-md text-title-md text-primary font-bold">Dhaka Delivery Hubs</span><div class="flex flex-col gap-space-xs font-body-md text-body-md text-on-surface-variant"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-primary">pin_drop</span>Bashundhara R/A</span><span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-primary">pin_drop</span>Mirpur DOHS &amp; Sec 10</span><span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-primary">pin_drop</span>Dhanmondi (Road 27/32)</span><span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-primary">pin_drop</span>Uttara Sectors 1-14</span><span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-primary">pin_drop</span>Banani &amp; Gulshan</span><span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-primary">pin_drop</span>Mohammadpur &amp; Ring Rd</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-title-md text-title-md text-primary font-bold">Meal Solutions</span><nav class="flex flex-col gap-space-xs" data-active-classes="text-primary font-bold"><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="meal-subscriptions" href="#">Student Mess Pass (Monthly)</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="office-lunch-box" href="#">Corporate &amp; Office Lunch Box</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="dietary-specialties" href="#">Diabetic &amp; Low-Oil Thali</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="traditional-weekend-feasts" href="#">Traditional Weekend Kacchi</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="party-orders" href="#">Milad &amp; Community Catering</a></nav></div><div class="flex flex-col gap-space-sm"><span class="font-title-md text-title-md text-primary font-bold">Empowerment &amp; Trust</span><nav class="flex flex-col gap-space-xs" data-active-classes="text-primary font-bold"><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="become-a-home-chef" href="#">Register as Home Chef</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="food-safety-&amp;-hygiene" href="#">BSTI &amp; Kitchen Audit Rules</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="chef-community-stories" href="#">Mothers' Success Stories</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="faq-and-support" href="#">Customer FAQ &amp; Refunds</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="rider-partners" href="#">Neighborhood Riders</a></nav></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant font-body-sm text-body-sm"><div class="flex items-center gap-space-md flex-wrap"><span class="font-label-sm text-label-sm font-semibold text-on-surface">Seamless Payment:</span><span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold">bKash</span><span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold">Nagad</span><span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold">Upay</span><span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold">Visa / Mastercard</span><span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold">Cash on Delivery</span></div><p class="text-center md:text-right">© 2025 Ghorer Ranna Ltd. A Taste of Home, Delivered to Your Door. All rights reserved.</p></div></div></footer></body></html>

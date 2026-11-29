@@ -1,0 +1,6 @@
+{
+  "name": "Ghorer Ranna",
+  "description": "Fresh, hygienic homemade Bengali meals and student mess tiffin subscriptions cooked by verified local home chefs across Dhaka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

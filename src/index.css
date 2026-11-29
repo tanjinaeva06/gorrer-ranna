@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #962311;
+  --color-primary-container: #b83b26;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #ffdfd9;
+  --color-primary-fixed: #ffdad3;
+  --color-primary-fixed-dim: #ffb4a6;
+  --color-on-primary-fixed: #3f0300;
+  --color-on-primary-fixed-variant: #8b1a09;
+
+  --color-secondary: #904d00;
+  --color-secondary-container: #fe932c;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #663500;
+  --color-secondary-fixed: #ffdcc3;
+  --color-secondary-fixed-dim: #ffb77d;
+  --color-on-secondary-fixed: #2f1500;
+  --color-on-secondary-fixed-variant: #6e3900;
+
+  --color-tertiary: #005c27;
+  --color-tertiary-container: #007735;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #98fcaa;
+  --color-tertiary-fixed: #95f8a7;
+  --color-tertiary-fixed-dim: #79db8d;
+  --color-on-tertiary-fixed: #00210a;
+  --color-on-tertiary-fixed-variant: #005323;
+
+  --color-surface: #fff8f5;
+  --color-background: #fff8f5;
+  --color-surface-bright: #fff8f5;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #fcf1ec;
+  --color-surface-container: #f7ece7;
+  --color-surface-container-high: #f1e6e1;
+  --color-surface-container-highest: #ebe0db;
+  --color-surface-variant: #ebe0db;
+  --color-surface-dim: #e2d8d3;
+
+  --color-on-surface: #1f1b18;
+  --color-on-background: #1f1b18;
+  --color-on-surface-variant: #59413d;
+  --color-outline: #8c716b;
+  --color-outline-variant: #e0bfb9;
+  --color-inverse-surface: #352f2c;
+  --color-inverse-on-surface: #f9efe9;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+  }
+
+  h1, h2 {
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
